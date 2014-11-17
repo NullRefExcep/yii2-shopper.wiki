@@ -6,5 +6,6 @@ Useful links for project:
   - [Shopping cart](https://github.com/omnilight/yii2-shopping-cart)
   - [Font Awesome](https://github.com/rmrevin/yii2-fontawesome)
   - [Widgets](https://github.com/kartik-v/yii2-widgets)
+  - [Settings](https://github.com/phemellc/yii2-settings)
 - HTML&CSS
   - [Bootstrap admin theme](https://github.com/IronSummitMedia/startbootstrap-sb-admin-2)
