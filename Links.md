@@ -7,5 +7,6 @@ Useful links for project:
   - [Font Awesome](https://github.com/rmrevin/yii2-fontawesome)
   - [Widgets](https://github.com/kartik-v/yii2-widgets)
   - [Settings](https://github.com/phemellc/yii2-settings)
+  - [ACE](https://github.com/trntv/yii2-aceeditor)
 - HTML&CSS
   - [Bootstrap admin theme](https://github.com/IronSummitMedia/startbootstrap-sb-admin-2)
