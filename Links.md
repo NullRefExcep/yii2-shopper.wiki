@@ -1,4 +1,6 @@
 Useful links for project:
+- General
+  - [.ENV](https://github.com/vlucas/phpdotenv)
 - Yii2 plugins
   - [FancyBox](https://github.com/newerton/yii2-fancybox)
   - [ManyToManyBehavior](https://github.com/voskobovich/ManyToManyBehavior)
