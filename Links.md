@@ -1,5 +1,6 @@
 Useful links for project:
 - Yii2 plugins
+  - [ManyToManyBehavior](https://github.com/voskobovich/ManyToManyBehavior)
   - [ElFinder](https://github.com/MihailDev/yii2-elfinder)
   - [CKEditor](https://github.com/MihailDev/yii2-ckeditor)
   - [ACE(editor)](https://github.com/trntv/yii2-aceeditor)
