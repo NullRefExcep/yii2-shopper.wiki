@@ -15,5 +15,6 @@ Useful links for project:
   - [Auth](https://github.com/Nodge/yii2-eauth)
   - [Thumbler](https://github.com/Alex-Bond/yii2-thumbler)
   - [Multiple input](https://github.com/unclead/yii2-multiple-input)
+  - [Fullcalendar](https://github.com/philippfrenzel/yii2fullcalendar)
 - HTML&CSS
   - [Bootstrap admin theme](https://github.com/IronSummitMedia/startbootstrap-sb-admin-2)
