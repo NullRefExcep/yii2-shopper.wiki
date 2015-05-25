@@ -13,5 +13,7 @@ Useful links for project:
   - [Widgets](https://github.com/kartik-v/yii2-widgets)
   - [Settings](https://github.com/phemellc/yii2-settings)
   - [Auth](https://github.com/Nodge/yii2-eauth)
+  - [Thumbler](https://github.com/Alex-Bond/yii2-thumbler)
+  - [Multiple input](https://github.com/unclead/yii2-multiple-input)
 - HTML&CSS
   - [Bootstrap admin theme](https://github.com/IronSummitMedia/startbootstrap-sb-admin-2)
