@@ -18,3 +18,4 @@ Useful links for project:
   - [Fullcalendar](https://github.com/philippfrenzel/yii2fullcalendar)
 - HTML&CSS
   - [Bootstrap admin theme](https://github.com/IronSummitMedia/startbootstrap-sb-admin-2)
+  - [Owl Carousel](http://owlcarousel.owlgraphic.com/)
