@@ -19,3 +19,4 @@ Useful links for project:
 - HTML&CSS
   - [Bootstrap admin theme](https://github.com/IronSummitMedia/startbootstrap-sb-admin-2)
   - [Owl Carousel](http://owlcarousel.owlgraphic.com/)
+  - [SuperSliedes](https://github.com/nicinabox/superslides)
