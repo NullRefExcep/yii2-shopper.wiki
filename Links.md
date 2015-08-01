@@ -16,6 +16,7 @@ Useful links for project:
   - [Thumbler](https://github.com/Alex-Bond/yii2-thumbler)
   - [Multiple input](https://github.com/unclead/yii2-multiple-input)
   - [Fullcalendar](https://github.com/philippfrenzel/yii2fullcalendar)
+  - [Users module](https://github.com/dektrium/yii2-user)
 - Front-end
   - [Bootstrap admin theme](https://github.com/IronSummitMedia/startbootstrap-sb-admin-2)
   - [Owl Carousel](http://owlcarousel.owlgraphic.com/)
