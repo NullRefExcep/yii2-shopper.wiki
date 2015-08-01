@@ -20,3 +20,4 @@ Useful links for project:
   - [Bootstrap admin theme](https://github.com/IronSummitMedia/startbootstrap-sb-admin-2)
   - [Owl Carousel](http://owlcarousel.owlgraphic.com/)
   - [SuperSliedes](https://github.com/nicinabox/superslides)
+  - [JavaScript Custom Forms](https://github.com/w3co/jcf)
