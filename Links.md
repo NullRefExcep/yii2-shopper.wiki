@@ -22,3 +22,4 @@ Useful links for project:
   - [Owl Carousel](http://owlcarousel.owlgraphic.com/)
   - [SuperSliedes](https://github.com/nicinabox/superslides)
   - [JavaScript Custom Forms](https://github.com/w3co/jcf)
+  - [Wheelnav](https://github.com/softwaretailoring/wheelnav)
