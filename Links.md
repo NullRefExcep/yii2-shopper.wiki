@@ -23,3 +23,4 @@ Useful links for project:
   - [SuperSliedes](https://github.com/nicinabox/superslides)
   - [JavaScript Custom Forms](https://github.com/w3co/jcf)
   - [Wheelnav](https://github.com/softwaretailoring/wheelnav)
+  - [liMarquee (Running tape)](https://github.com/omcg33/jquery.limarquee)
