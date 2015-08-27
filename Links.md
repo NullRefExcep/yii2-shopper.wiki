@@ -25,8 +25,11 @@ Useful links for project:
   - [SuperSliedes](https://github.com/nicinabox/superslides)
   - [Wheelnav](https://github.com/softwaretailoring/wheelnav)
   - [liMarquee (Running tape)](https://github.com/omcg33/jquery.limarquee)
+  - [ImgAreaSelect (Crop)](https://github.com/odyniec/imgareaselect)
   - Forms
     - [JavaScript Custom Forms](https://github.com/w3co/jcf)
     - [JSTree](https://github.com/vakata/jstree)
     - [ion.checkRadio](https://github.com/IonDen/ion.checkRadio/)
   - Scrollbars
+  - Canvas & SVG
+    - [FabricJS]()
