@@ -24,3 +24,4 @@ Useful links for project:
   - [JavaScript Custom Forms](https://github.com/w3co/jcf)
   - [Wheelnav](https://github.com/softwaretailoring/wheelnav)
   - [liMarquee (Running tape)](https://github.com/omcg33/jquery.limarquee)
+  - [JSTree](https://github.com/vakata/jstree)
