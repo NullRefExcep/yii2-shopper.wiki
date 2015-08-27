@@ -18,10 +18,13 @@ Useful links for project:
   - [Fullcalendar](https://github.com/philippfrenzel/yii2fullcalendar)
   - [Users module](https://github.com/dektrium/yii2-user)
 - Front-end
-  - [Bootstrap admin theme](https://github.com/IronSummitMedia/startbootstrap-sb-admin-2)
+  - Bootstrap admin theme
+    - [SB Admin](https://github.com/IronSummitMedia/startbootstrap-sb-admin-2)
+    - [Devoops](https://github.com/devoopsme/devoops)
   - [Owl Carousel](http://owlcarousel.owlgraphic.com/)
   - [SuperSliedes](https://github.com/nicinabox/superslides)
-  - [JavaScript Custom Forms](https://github.com/w3co/jcf)
   - [Wheelnav](https://github.com/softwaretailoring/wheelnav)
   - [liMarquee (Running tape)](https://github.com/omcg33/jquery.limarquee)
-  - [JSTree](https://github.com/vakata/jstree)
+  - Forms
+    - [JavaScript Custom Forms](https://github.com/w3co/jcf)
+    - [JSTree](https://github.com/vakata/jstree)
