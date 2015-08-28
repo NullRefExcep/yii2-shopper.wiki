@@ -26,6 +26,7 @@ Useful links for project:
   - [Wheelnav](https://github.com/softwaretailoring/wheelnav)
   - [liMarquee (Running tape)](https://github.com/omcg33/jquery.limarquee)
   - [ImgAreaSelect (Crop)](https://github.com/odyniec/imgareaselect)
+  - [Vis (Visualization library)](https://github.com/almende/vis)
   - Forms
     - [JavaScript Custom Forms](https://github.com/w3co/jcf)
     - [JSTree](https://github.com/vakata/jstree)
