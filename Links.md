@@ -22,6 +22,7 @@ Useful links for project:
     - [SB Admin](https://github.com/IronSummitMedia/startbootstrap-sb-admin-2)
     - [Devoops](https://github.com/devoopsme/devoops)
   - [Owl Carousel](http://owlcarousel.owlgraphic.com/)
+  - [rcarousel](https://github.com/ryrych/rcarousel)
   - [SuperSliedes](https://github.com/nicinabox/superslides)
   - [Wheelnav](https://github.com/softwaretailoring/wheelnav)
   - [liMarquee (Running tape)](https://github.com/omcg33/jquery.limarquee)
