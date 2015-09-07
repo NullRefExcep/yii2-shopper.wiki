@@ -30,6 +30,7 @@ Useful links for project:
   - [Mapster (img area)](https://github.com/jamietre/imagemapster)
   - [vis.js (Visualization)](https://github.com/almende/vis)
   - [spin.js](https://github.com/fgnass/spin.js)
+  - [jsrender](https://github.com/borismoore/jsrender)
   - Forms
     - [JavaScript Custom Forms](https://github.com/w3co/jcf)
     - [JSTree](https://github.com/vakata/jstree)
