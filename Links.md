@@ -29,6 +29,7 @@ Useful links for project:
   - [ImgAreaSelect (Crop)](https://github.com/odyniec/imgareaselect)
   - [Mapster (img area)](https://github.com/jamietre/imagemapster)
   - [vis.js (Visualization)](https://github.com/almende/vis)
+  - [spin.js](https://github.com/fgnass/spin.js)
   - Forms
     - [JavaScript Custom Forms](https://github.com/w3co/jcf)
     - [JSTree](https://github.com/vakata/jstree)
