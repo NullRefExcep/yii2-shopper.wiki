@@ -2,6 +2,7 @@ Useful links for project:
 - General
   - [.ENV](https://github.com/vlucas/phpdotenv)
 - Yii2 plugins
+  - [SoftDelete](https://github.com/yii2tech/ar-softdelete)
   - [FancyBox](https://github.com/newerton/yii2-fancybox)
   - [ManyToManyBehavior](https://github.com/voskobovich/ManyToManyBehavior)
   - [ElFinder](https://github.com/MihailDev/yii2-elfinder)
