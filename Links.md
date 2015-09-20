@@ -41,6 +41,7 @@ Useful links for project:
     - [JSTree](https://github.com/vakata/jstree)
     - [ion.checkRadio](https://github.com/IonDen/ion.checkRadio/)
   - Scrollbars
-    - [Custom Scroll] (https://github.com/malihu/malihu-custom-scrollbar-plugin)
+    - [Nice Scroll](https://github.com/inuyaksa/jquery.nicescroll)
+    - [Custom Scroll](https://github.com/malihu/malihu-custom-scrollbar-plugin)
   - Canvas & SVG
     - [FabricJS]()
