@@ -36,6 +36,7 @@ Useful links for project:
   - [vis.js (Visualization)](https://github.com/almende/vis)
   - [spin.js](https://github.com/fgnass/spin.js)
   - [jsrender](https://github.com/borismoore/jsrender)
+  - [Justified Gallery](https://github.com/miromannino/Justified-Gallery)
   - Forms
     - [JavaScript Custom Forms](https://github.com/w3co/jcf)
     - [JSTree](https://github.com/vakata/jstree)
