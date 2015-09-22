@@ -37,6 +37,8 @@ Useful links for project:
   - [spin.js](https://github.com/fgnass/spin.js)
   - [jsrender](https://github.com/borismoore/jsrender)
   - [Justified Gallery](https://github.com/miromannino/Justified-Gallery)
+  - Spinners
+    - [SpinKit](https://github.com/tobiasahlin/SpinKit)
   - Forms
     - [JavaScript Custom Forms](https://github.com/w3co/jcf)
     - [JSTree](https://github.com/vakata/jstree)
