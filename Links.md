@@ -48,4 +48,7 @@ Useful links for project:
     - [Nice Scroll](https://github.com/inuyaksa/jquery.nicescroll)
     - [Custom Scroll](https://github.com/malihu/malihu-custom-scrollbar-plugin)
   - Canvas & SVG
-    - [FabricJS]()
+    - [FabricJS](https://github.com/kangax/fabric.js)
+  - Animations
+    - [ScrollMagic](https://github.com/janpaepke/ScrollMagic)
+    - [GSAP](https://github.com/greensock/GreenSock-JS)
