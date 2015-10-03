@@ -52,3 +52,4 @@ Useful links for project:
   - Animations
     - [ScrollMagic](https://github.com/janpaepke/ScrollMagic)
     - [GSAP](https://github.com/greensock/GreenSock-JS)
+    - [skrollr](https://github.com/Prinzhorn/skrollr)
