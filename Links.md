@@ -2,6 +2,7 @@ Useful links for project:
 - General
   - [.ENV](https://github.com/vlucas/phpdotenv)
   - [Faker](https://github.com/fzaninotto/Faker)
+  - [Stringy](https://github.com/danielstjules/Stringy)
 - Yii2 plugins
   - [SoftDelete](https://github.com/yii2tech/ar-softdelete)
   - [FancyBox](https://github.com/newerton/yii2-fancybox)
