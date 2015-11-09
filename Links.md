@@ -55,3 +55,5 @@ Useful links for project:
     - [ScrollMagic](https://github.com/janpaepke/ScrollMagic)
     - [GSAP](https://github.com/greensock/GreenSock-JS)
     - [skrollr](https://github.com/Prinzhorn/skrollr)
+  - Icons
+    - [Pictonic](https://pictonic.co/)
