@@ -46,6 +46,7 @@ Useful links for project:
     - [JavaScript Custom Forms](https://github.com/w3co/jcf)
     - [JSTree](https://github.com/vakata/jstree)
     - [ion.checkRadio](https://github.com/IonDen/ion.checkRadio/)
+    - [awesomplete](https://github.com/LeaVerou/awesomplete)
   - Scrollbars
     - [Nice Scroll](https://github.com/inuyaksa/jquery.nicescroll)
     - [Custom Scroll](https://github.com/malihu/malihu-custom-scrollbar-plugin)
